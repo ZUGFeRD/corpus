@@ -327,6 +327,34 @@ from which you can see that "def" is e.g. BT-14:
 
 And don't forget to have fun.
 
+This is whats supposed to pass, if it was for failing one could e.g. also check for
+* BOM
+* Additional unallowed elements like ReferencedDeliveryNote in XR
+* pdf with embedded  ubl
+* zugferd with plain PDF instead of pdf/a 
+* pdf a/4
+* calculation errors
+* UBL credit note
+* ZF1 XML
+* too new/old version of CII
+* too new/old version von UBL
+* embedded file via PDF-alias
+* embedded file via PDF-tree bzw. list
+* Add. PDF-Attachments
+* Add. Xml-Attachments
+* EICAR
+* comprehensive test CII 16931
+* comprehensive test UBL 16931
+* comprehensive test CII Extended
+* CTC-FR?
+* Different Namespace Prefixes 
+* Gross=Net*1,19
+* C62 or XPP instead of H87 as Unit Code
+* HATE Test
+* Tax codes O and E and S mixed in an invoice
+
+
+
 Kind regards,\
 Your Mustang Team\
 Jochen Stärk\
