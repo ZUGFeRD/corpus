@@ -347,7 +347,8 @@ This is whats supposed to pass, if it was for failing one could e.g. also check 
 * comprehensive test UBL 16931
 * comprehensive test CII Extended
 * CTC-FR?
-* Different Namespace Prefixes 
+* Different Namespace Prefixes (this [should work](https://www.zugferd-community.net/de/infothek/technical_xml_regarding_fixed_namespace_prefixes_rsm_ram_) )
+* Unusual Base Amounts (this should work)
 * Gross=Net*1,19
 * C62 or XPP instead of H87 as Unit Code
 * HATE Test
