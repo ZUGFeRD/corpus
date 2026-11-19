@@ -1,0 +1,2333 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rsm:CrossIndustryInvoice xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+  <rsm:ExchangedDocumentContext>
+    <ram:TestIndicator>
+      <udt:Indicator>false</udt:Indicator>
+    </ram:TestIndicator>
+    <ram:BusinessProcessSpecifiedDocumentContextParameter>
+      <ram:ID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</ram:ID>
+    </ram:BusinessProcessSpecifiedDocumentContextParameter>
+    <ram:GuidelineSpecifiedDocumentContextParameter>
+      <ram:ID>urn:cen.eu:en16931:2017#conformant#urn:factur-x.eu:1p0:extended</ram:ID>
+    </ram:GuidelineSpecifiedDocumentContextParameter>
+  </rsm:ExchangedDocumentContext>
+  <rsm:ExchangedDocument>
+    <ram:ID>RE-2026-0001</ram:ID>
+    <ram:Name>RECHNUNG</ram:Name>
+    <ram:TypeCode>380</ram:TypeCode>
+    <ram:IssueDateTime>
+      <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+    </ram:IssueDateTime>
+    <ram:CopyIndicator>
+      <udt:Indicator>false</udt:Indicator>
+    </ram:CopyIndicator>
+    <ram:LanguageID>deu</ram:LanguageID>
+    <ram:IncludedNote>
+      <ram:ContentCode>ST3</ram:ContentCode>
+      <ram:Content>Text BT-22</ram:Content>
+      <ram:SubjectCode>AAI</ram:SubjectCode>
+    </ram:IncludedNote>
+    <ram:EffectiveSpecifiedPeriod>
+      <ram:CompleteDateTime>
+        <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+      </ram:CompleteDateTime>
+    </ram:EffectiveSpecifiedPeriod>
+  </rsm:ExchangedDocument>
+  <rsm:SupplyChainTradeTransaction>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>1</ram:LineID>
+        <ram:LineStatusCode>1</ram:LineStatusCode>
+        <ram:LineStatusReasonCode>DETAIL</ram:LineStatusReasonCode>
+        <ram:IncludedNote>
+          <ram:ContentCode>ST3</ram:ContentCode>
+          <ram:Content>Text BT-127</ram:Content>
+          <ram:SubjectCode>AAI</ram:SubjectCode>
+        </ram:IncludedNote>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:ID>ID-BT-X-305</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-157</ram:GlobalID>
+        <ram:SellerAssignedID>ID-BT-155</ram:SellerAssignedID>
+        <ram:BuyerAssignedID>ID-BT-156</ram:BuyerAssignedID>
+        <ram:IndustryAssignedID>ID-BT-X-532</ram:IndustryAssignedID>
+        <ram:ModelID>ID-BT-X-533</ram:ModelID>
+        <ram:Name>Name BT-153</ram:Name>
+        <ram:Description>Text BT-154</ram:Description>
+        <ram:BatchID>Text BT-X-534</ram:BatchID>
+        <ram:BrandName>Text BT-X-535</ram:BrandName>
+        <ram:ModelName>Text BT-X-536</ram:ModelName>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Text BT-160</ram:Description>
+          <ram:Value>Text BT-161</ram:Value>
+        </ram:ApplicableProductCharacteristic>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Gewicht</ram:Description>
+          <ram:ValueMeasure unitCode="KGM">2.5</ram:ValueMeasure>
+        </ram:ApplicableProductCharacteristic>
+        <ram:DesignatedProductClassification>
+          <ram:ClassCode listID="TST" listVersionID="D22B">ID-BT-158</ram:ClassCode>
+          <ram:ClassName>Text BT-X-13</ram:ClassName>
+        </ram:DesignatedProductClassification>
+        <ram:IndividualTradeProductInstance>
+          <ram:BatchID>ID-BT-X-306</ram:BatchID>
+          <ram:SupplierAssignedSerialID>ID-BT-X-307</ram:SupplierAssignedSerialID>
+        </ram:IndividualTradeProductInstance>
+        <ram:OriginTradeCountry>
+          <ram:ID>DE</ram:ID>
+        </ram:OriginTradeCountry>
+        <ram:ManufacturerTradeParty>
+          <ram:ID>ID-BT-X-593</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-594</ram:GlobalID>
+          <ram:Name>Name BT-X-595</ram:Name>
+          <ram:RoleCode>MF</ram:RoleCode>
+          <ram:Description>Text BT-X-597</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-598</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-599</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-600</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-601</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-607</ram:LineOne>
+            <ram:LineTwo>Text BT-X-608</ram:LineTwo>
+            <ram:LineThree>Text BT-X-609</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-612</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ManufacturerTradeParty>
+        <ram:IncludedReferencedProduct>
+          <ram:ID>ID-BT-X-308</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-15</ram:GlobalID>
+          <ram:SellerAssignedID>ID-BT-X-16</ram:SellerAssignedID>
+          <ram:BuyerAssignedID>ID-BT-X-17</ram:BuyerAssignedID>
+          <ram:IndustryAssignedID>ID-BT-X-309</ram:IndustryAssignedID>
+          <ram:Name>Name BT-X-18</ram:Name>
+          <ram:Description>Text BT-X-19</ram:Description>
+          <ram:UnitQuantity unitCode="H87">1</ram:UnitQuantity>
+        </ram:IncludedReferencedProduct>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:ApplicableTradeDeliveryTerms>
+          <ram:DeliveryTypeCode>EXW</ram:DeliveryTypeCode>
+          <ram:RelevantTradeLocation>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:Name>Name BT-X-566</ram:Name>
+          </ram:RelevantTradeLocation>
+        </ram:ApplicableTradeDeliveryTerms>
+        <ram:SellerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-537</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:SellerOrderReferencedDocument>
+        <ram:BuyerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-21</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:BuyerOrderReferencedDocument>
+        <ram:QuotationReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-310</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:QuotationReferencedDocument>
+        <ram:ContractReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-24</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ContractReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-27</ram:IssuerAssignedID>
+          <ram:URIID>info@example.com</ram:URIID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:Name>Name BT-X-299</ram:Name>
+          <ram:AttachmentBinaryObject mimeCode="application/pdf" filename="anhang.pdf">JVBERi0xLjQKJcOkw7zDtsOfCjEgMCBvYmoKPDwvVHlwZS9DYXRhbG9nPj4KZW5kb2JqCnRyYWlsZXIKPDwvUm9vdCAxIDAgUj4+CiUlRU9G</ram:AttachmentBinaryObject>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:AdditionalReferencedDocument>
+        <ram:GrossPriceProductTradePrice>
+          <ram:ChargeAmount>10.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>false</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>15.00</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>1.50</ram:ActualAmount>
+            <ram:ReasonCode>95</ram:ReasonCode>
+            <ram:Reason>Text BT-X-36</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode>FC</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+        </ram:GrossPriceProductTradePrice>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>9.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:IncludedTradeTax>
+            <ram:CalculatedAmount>1.71</ram:CalculatedAmount>
+            <ram:TypeCode>VAT</ram:TypeCode>
+            <ram:CategoryCode>S</ram:CategoryCode>
+            <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+          </ram:IncludedTradeTax>
+        </ram:NetPriceProductTradePrice>
+        <ram:ItemSellerTradeParty>
+          <ram:ID>ID-BT-X-567</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-568</ram:GlobalID>
+          <ram:Name>Name BT-X-569</ram:Name>
+          <ram:RoleCode>SE</ram:RoleCode>
+          <ram:Description>Text BT-X-571</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-572</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-573</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-574</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-574-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-580</ram:LineOne>
+            <ram:LineTwo>Text BT-X-581</ram:LineTwo>
+            <ram:LineThree>Text BT-X-582</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-585</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ItemSellerTradeParty>
+        <ram:UltimateCustomerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-43</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:UltimateCustomerOrderReferencedDocument>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">10</ram:BilledQuantity>
+        <ram:ChargeFreeQuantity unitCode="H87">1</ram:ChargeFreeQuantity>
+        <ram:PackageQuantity unitCode="H87">2</ram:PackageQuantity>
+        <ram:PerPackageUnitQuantity unitCode="H87">5</ram:PerPackageUnitQuantity>
+        <ram:ShipToTradeParty>
+          <ram:ID>ID-BT-186-00</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-186</ram:GlobalID>
+          <ram:Name>Name BT-X-50</ram:Name>
+          <ram:RoleCode>ST</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-51</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-52</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-54</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-54-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-59</ram:LineOne>
+            <ram:LineTwo>Text BT-X-60</ram:LineTwo>
+            <ram:LineThree>Text BT-X-61</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-64</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ShipToTradeParty>
+        <ram:UltimateShipToTradeParty>
+          <ram:ID>ID-BT-X-67</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-68</ram:GlobalID>
+          <ram:Name>Name BT-X-69</ram:Name>
+          <ram:RoleCode>UC</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-70</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-71</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-72</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-72-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-77</ram:LineOne>
+            <ram:LineTwo>Text BT-X-78</ram:LineTwo>
+            <ram:LineThree>Text BT-X-79</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-82</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:UltimateShipToTradeParty>
+        <ram:ActualDeliverySupplyChainEvent>
+          <ram:OccurrenceDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:OccurrenceDateTime>
+        </ram:ActualDeliverySupplyChainEvent>
+        <ram:DespatchAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-86</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DespatchAdviceReferencedDocument>
+        <ram:ReceivingAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-89</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ReceivingAdviceReferencedDocument>
+        <ram:DeliveryNoteReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-92</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DeliveryNoteReferencedDocument>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:CalculatedAmount>17.10</ram:CalculatedAmount>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:DueDateTypeCode>5</ram:DueDateTypeCode>
+          <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:BillingSpecifiedPeriod>
+          <ram:StartDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:StartDateTime>
+          <ram:EndDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:EndDateTime>
+        </ram:BillingSpecifiedPeriod>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>false</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>10.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>9.00</ram:ActualAmount>
+          <ram:ReasonCode>95</ram:ReasonCode>
+          <ram:Reason>Text BT-139</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode>FC</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>90.00</ram:LineTotalAmount>
+          <ram:ChargeTotalAmount>9.00</ram:ChargeTotalAmount>
+          <ram:AllowanceTotalAmount>9.00</ram:AllowanceTotalAmount>
+          <ram:TaxTotalAmount currencyID="EUR">17.10</ram:TaxTotalAmount>
+          <ram:TaxTotalAmount currencyID="USD">18.81</ram:TaxTotalAmount>
+          <ram:GrandTotalAmount>107.10</ram:GrandTotalAmount>
+          <ram:TotalAllowanceChargeAmount>0.00</ram:TotalAllowanceChargeAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+        <ram:InvoiceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-331</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>380</ram:TypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:InvoiceReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-128</ram:IssuerAssignedID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+        </ram:AdditionalReferencedDocument>
+        <ram:ReceivableSpecifiedTradeAccountingAccount>
+          <ram:ID>Text BT-133</ram:ID>
+          <ram:TypeCode>1</ram:TypeCode>
+        </ram:ReceivableSpecifiedTradeAccountingAccount>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>2</ram:LineID>
+        <ram:LineStatusCode>1</ram:LineStatusCode>
+        <ram:LineStatusReasonCode>DETAIL</ram:LineStatusReasonCode>
+        <ram:IncludedNote>
+          <ram:ContentCode>ST3</ram:ContentCode>
+          <ram:Content>Text BT-127</ram:Content>
+          <ram:SubjectCode>AAI</ram:SubjectCode>
+        </ram:IncludedNote>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:ID>ID-BT-X-305</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-157</ram:GlobalID>
+        <ram:SellerAssignedID>ID-BT-155</ram:SellerAssignedID>
+        <ram:BuyerAssignedID>ID-BT-156</ram:BuyerAssignedID>
+        <ram:IndustryAssignedID>ID-BT-X-532</ram:IndustryAssignedID>
+        <ram:ModelID>ID-BT-X-533</ram:ModelID>
+        <ram:Name>Name BT-153</ram:Name>
+        <ram:Description>Text BT-154</ram:Description>
+        <ram:BatchID>Text BT-X-534</ram:BatchID>
+        <ram:BrandName>Text BT-X-535</ram:BrandName>
+        <ram:ModelName>Text BT-X-536</ram:ModelName>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Text BT-160</ram:Description>
+          <ram:Value>Text BT-161</ram:Value>
+        </ram:ApplicableProductCharacteristic>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Gewicht</ram:Description>
+          <ram:ValueMeasure unitCode="KGM">2.5</ram:ValueMeasure>
+        </ram:ApplicableProductCharacteristic>
+        <ram:DesignatedProductClassification>
+          <ram:ClassCode listID="TST" listVersionID="D22B">ID-BT-158</ram:ClassCode>
+          <ram:ClassName>Text BT-X-13</ram:ClassName>
+        </ram:DesignatedProductClassification>
+        <ram:IndividualTradeProductInstance>
+          <ram:BatchID>ID-BT-X-306</ram:BatchID>
+          <ram:SupplierAssignedSerialID>ID-BT-X-307</ram:SupplierAssignedSerialID>
+        </ram:IndividualTradeProductInstance>
+        <ram:OriginTradeCountry>
+          <ram:ID>DE</ram:ID>
+        </ram:OriginTradeCountry>
+        <ram:ManufacturerTradeParty>
+          <ram:ID>ID-BT-X-593</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-594</ram:GlobalID>
+          <ram:Name>Name BT-X-595</ram:Name>
+          <ram:RoleCode>MF</ram:RoleCode>
+          <ram:Description>Text BT-X-597</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-598</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-599</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-600</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-601</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-607</ram:LineOne>
+            <ram:LineTwo>Text BT-X-608</ram:LineTwo>
+            <ram:LineThree>Text BT-X-609</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-612</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ManufacturerTradeParty>
+        <ram:IncludedReferencedProduct>
+          <ram:ID>ID-BT-X-308</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-15</ram:GlobalID>
+          <ram:SellerAssignedID>ID-BT-X-16</ram:SellerAssignedID>
+          <ram:BuyerAssignedID>ID-BT-X-17</ram:BuyerAssignedID>
+          <ram:IndustryAssignedID>ID-BT-X-309</ram:IndustryAssignedID>
+          <ram:Name>Name BT-X-18</ram:Name>
+          <ram:Description>Text BT-X-19</ram:Description>
+          <ram:UnitQuantity unitCode="H87">1</ram:UnitQuantity>
+        </ram:IncludedReferencedProduct>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:ApplicableTradeDeliveryTerms>
+          <ram:DeliveryTypeCode>EXW</ram:DeliveryTypeCode>
+          <ram:RelevantTradeLocation>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:Name>Name BT-X-566</ram:Name>
+          </ram:RelevantTradeLocation>
+        </ram:ApplicableTradeDeliveryTerms>
+        <ram:SellerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-537</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:SellerOrderReferencedDocument>
+        <ram:BuyerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-21</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:BuyerOrderReferencedDocument>
+        <ram:QuotationReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-310</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:QuotationReferencedDocument>
+        <ram:ContractReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-24</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ContractReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-27</ram:IssuerAssignedID>
+          <ram:URIID>info@example.com</ram:URIID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:Name>Name BT-X-299</ram:Name>
+          <ram:AttachmentBinaryObject mimeCode="application/pdf" filename="anhang.pdf">JVBERi0xLjQKJcOkw7zDtsOfCjEgMCBvYmoKPDwvVHlwZS9DYXRhbG9nPj4KZW5kb2JqCnRyYWlsZXIKPDwvUm9vdCAxIDAgUj4+CiUlRU9G</ram:AttachmentBinaryObject>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:AdditionalReferencedDocument>
+        <ram:GrossPriceProductTradePrice>
+          <ram:ChargeAmount>10.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>false</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>15.00</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>1.50</ram:ActualAmount>
+            <ram:ReasonCode>95</ram:ReasonCode>
+            <ram:Reason>Text BT-X-36</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode>FC</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+        </ram:GrossPriceProductTradePrice>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>9.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:IncludedTradeTax>
+            <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+            <ram:TypeCode>VAT</ram:TypeCode>
+            <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+            <ram:CategoryCode>E</ram:CategoryCode>
+            <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+            <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+          </ram:IncludedTradeTax>
+        </ram:NetPriceProductTradePrice>
+        <ram:ItemSellerTradeParty>
+          <ram:ID>ID-BT-X-567</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-568</ram:GlobalID>
+          <ram:Name>Name BT-X-569</ram:Name>
+          <ram:RoleCode>SE</ram:RoleCode>
+          <ram:Description>Text BT-X-571</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-572</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-573</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-574</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-574-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-580</ram:LineOne>
+            <ram:LineTwo>Text BT-X-581</ram:LineTwo>
+            <ram:LineThree>Text BT-X-582</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-585</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ItemSellerTradeParty>
+        <ram:UltimateCustomerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-43</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:UltimateCustomerOrderReferencedDocument>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">10</ram:BilledQuantity>
+        <ram:ChargeFreeQuantity unitCode="H87">1</ram:ChargeFreeQuantity>
+        <ram:PackageQuantity unitCode="H87">2</ram:PackageQuantity>
+        <ram:PerPackageUnitQuantity unitCode="H87">5</ram:PerPackageUnitQuantity>
+        <ram:ShipToTradeParty>
+          <ram:ID>ID-BT-186-00</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-186</ram:GlobalID>
+          <ram:Name>Name BT-X-50</ram:Name>
+          <ram:RoleCode>ST</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-51</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-52</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-54</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-54-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-59</ram:LineOne>
+            <ram:LineTwo>Text BT-X-60</ram:LineTwo>
+            <ram:LineThree>Text BT-X-61</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-64</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ShipToTradeParty>
+        <ram:UltimateShipToTradeParty>
+          <ram:ID>ID-BT-X-67</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-68</ram:GlobalID>
+          <ram:Name>Name BT-X-69</ram:Name>
+          <ram:RoleCode>UC</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-70</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-71</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-72</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-72-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-77</ram:LineOne>
+            <ram:LineTwo>Text BT-X-78</ram:LineTwo>
+            <ram:LineThree>Text BT-X-79</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-82</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:UltimateShipToTradeParty>
+        <ram:ActualDeliverySupplyChainEvent>
+          <ram:OccurrenceDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:OccurrenceDateTime>
+        </ram:ActualDeliverySupplyChainEvent>
+        <ram:DespatchAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-86</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DespatchAdviceReferencedDocument>
+        <ram:ReceivingAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-89</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ReceivingAdviceReferencedDocument>
+        <ram:DeliveryNoteReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-92</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DeliveryNoteReferencedDocument>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+          <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:BillingSpecifiedPeriod>
+          <ram:StartDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:StartDateTime>
+          <ram:EndDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:EndDateTime>
+        </ram:BillingSpecifiedPeriod>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>false</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>10.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>9.00</ram:ActualAmount>
+          <ram:ReasonCode>95</ram:ReasonCode>
+          <ram:Reason>Text BT-139</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode>FC</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>90.00</ram:LineTotalAmount>
+          <ram:ChargeTotalAmount>9.00</ram:ChargeTotalAmount>
+          <ram:AllowanceTotalAmount>9.00</ram:AllowanceTotalAmount>
+          <ram:TaxTotalAmount currencyID="EUR">0.00</ram:TaxTotalAmount>
+          <ram:TaxTotalAmount currencyID="USD">0.00</ram:TaxTotalAmount>
+          <ram:GrandTotalAmount>90.00</ram:GrandTotalAmount>
+          <ram:TotalAllowanceChargeAmount>0.00</ram:TotalAllowanceChargeAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+        <ram:InvoiceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-331</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>380</ram:TypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:InvoiceReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-128</ram:IssuerAssignedID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+        </ram:AdditionalReferencedDocument>
+        <ram:ReceivableSpecifiedTradeAccountingAccount>
+          <ram:ID>Text BT-133</ram:ID>
+          <ram:TypeCode>1</ram:TypeCode>
+        </ram:ReceivableSpecifiedTradeAccountingAccount>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>3</ram:LineID>
+        <ram:ParentLineID>1</ram:ParentLineID>
+        <ram:LineStatusCode>1</ram:LineStatusCode>
+        <ram:LineStatusReasonCode>INFORMATION</ram:LineStatusReasonCode>
+        <ram:IncludedNote>
+          <ram:ContentCode>ST3</ram:ContentCode>
+          <ram:Content>Text BT-127</ram:Content>
+          <ram:SubjectCode>AAI</ram:SubjectCode>
+        </ram:IncludedNote>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:ID>ID-BT-X-305</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-157</ram:GlobalID>
+        <ram:SellerAssignedID>ID-BT-155</ram:SellerAssignedID>
+        <ram:BuyerAssignedID>ID-BT-156</ram:BuyerAssignedID>
+        <ram:IndustryAssignedID>ID-BT-X-532</ram:IndustryAssignedID>
+        <ram:ModelID>ID-BT-X-533</ram:ModelID>
+        <ram:Name>Name BT-153</ram:Name>
+        <ram:Description>Text BT-154</ram:Description>
+        <ram:BatchID>Text BT-X-534</ram:BatchID>
+        <ram:BrandName>Text BT-X-535</ram:BrandName>
+        <ram:ModelName>Text BT-X-536</ram:ModelName>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Text BT-160</ram:Description>
+          <ram:Value>Text BT-161</ram:Value>
+        </ram:ApplicableProductCharacteristic>
+        <ram:ApplicableProductCharacteristic>
+          <ram:TypeCode>AAA</ram:TypeCode>
+          <ram:Description>Gewicht</ram:Description>
+          <ram:ValueMeasure unitCode="KGM">2.5</ram:ValueMeasure>
+        </ram:ApplicableProductCharacteristic>
+        <ram:DesignatedProductClassification>
+          <ram:ClassCode listID="TST" listVersionID="D22B">ID-BT-158</ram:ClassCode>
+          <ram:ClassName>Text BT-X-13</ram:ClassName>
+        </ram:DesignatedProductClassification>
+        <ram:IndividualTradeProductInstance>
+          <ram:BatchID>ID-BT-X-306</ram:BatchID>
+          <ram:SupplierAssignedSerialID>ID-BT-X-307</ram:SupplierAssignedSerialID>
+        </ram:IndividualTradeProductInstance>
+        <ram:OriginTradeCountry>
+          <ram:ID>DE</ram:ID>
+        </ram:OriginTradeCountry>
+        <ram:ManufacturerTradeParty>
+          <ram:ID>ID-BT-X-593</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-594</ram:GlobalID>
+          <ram:Name>Name BT-X-595</ram:Name>
+          <ram:RoleCode>MF</ram:RoleCode>
+          <ram:Description>Text BT-X-597</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-598</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-599</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-600</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-601</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-607</ram:LineOne>
+            <ram:LineTwo>Text BT-X-608</ram:LineTwo>
+            <ram:LineThree>Text BT-X-609</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-612</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ManufacturerTradeParty>
+        <ram:IncludedReferencedProduct>
+          <ram:ID>ID-BT-X-308</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-15</ram:GlobalID>
+          <ram:SellerAssignedID>ID-BT-X-16</ram:SellerAssignedID>
+          <ram:BuyerAssignedID>ID-BT-X-17</ram:BuyerAssignedID>
+          <ram:IndustryAssignedID>ID-BT-X-309</ram:IndustryAssignedID>
+          <ram:Name>Name BT-X-18</ram:Name>
+          <ram:Description>Text BT-X-19</ram:Description>
+          <ram:UnitQuantity unitCode="H87">1</ram:UnitQuantity>
+        </ram:IncludedReferencedProduct>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:ApplicableTradeDeliveryTerms>
+          <ram:DeliveryTypeCode>EXW</ram:DeliveryTypeCode>
+          <ram:RelevantTradeLocation>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:Name>Name BT-X-566</ram:Name>
+          </ram:RelevantTradeLocation>
+        </ram:ApplicableTradeDeliveryTerms>
+        <ram:SellerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-537</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:SellerOrderReferencedDocument>
+        <ram:BuyerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-21</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:BuyerOrderReferencedDocument>
+        <ram:QuotationReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-310</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:QuotationReferencedDocument>
+        <ram:ContractReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-24</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ContractReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-27</ram:IssuerAssignedID>
+          <ram:URIID>info@example.com</ram:URIID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:Name>Name BT-X-299</ram:Name>
+          <ram:AttachmentBinaryObject mimeCode="application/pdf" filename="anhang.pdf">JVBERi0xLjQKJcOkw7zDtsOfCjEgMCBvYmoKPDwvVHlwZS9DYXRhbG9nPj4KZW5kb2JqCnRyYWlsZXIKPDwvUm9vdCAxIDAgUj4+CiUlRU9G</ram:AttachmentBinaryObject>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:AdditionalReferencedDocument>
+        <ram:GrossPriceProductTradePrice>
+          <ram:ChargeAmount>10.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>false</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>15.00</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>1.50</ram:ActualAmount>
+            <ram:ReasonCode>95</ram:ReasonCode>
+            <ram:Reason>Text BT-X-36</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode>FC</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>true</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:CalculationPercent>2.50</ram:CalculationPercent>
+            <ram:BasisAmount>10.00</ram:BasisAmount>
+            <ram:ActualAmount>0.25</ram:ActualAmount>
+            <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+            <ram:Reason>Text BT-X-303</ram:Reason>
+          </ram:AppliedTradeAllowanceCharge>
+        </ram:GrossPriceProductTradePrice>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>9.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:IncludedTradeTax>
+            <ram:CalculatedAmount>1.71</ram:CalculatedAmount>
+            <ram:TypeCode>VAT</ram:TypeCode>
+            <ram:CategoryCode>S</ram:CategoryCode>
+            <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+          </ram:IncludedTradeTax>
+        </ram:NetPriceProductTradePrice>
+        <ram:ItemSellerTradeParty>
+          <ram:ID>ID-BT-X-567</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-568</ram:GlobalID>
+          <ram:Name>Name BT-X-569</ram:Name>
+          <ram:RoleCode>SE</ram:RoleCode>
+          <ram:Description>Text BT-X-571</ram:Description>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-572</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-573</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-574</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-574-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-580</ram:LineOne>
+            <ram:LineTwo>Text BT-X-581</ram:LineTwo>
+            <ram:LineThree>Text BT-X-582</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-585</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ItemSellerTradeParty>
+        <ram:UltimateCustomerOrderReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-43</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:UltimateCustomerOrderReferencedDocument>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">10</ram:BilledQuantity>
+        <ram:ChargeFreeQuantity unitCode="H87">1</ram:ChargeFreeQuantity>
+        <ram:PackageQuantity unitCode="H87">2</ram:PackageQuantity>
+        <ram:PerPackageUnitQuantity unitCode="H87">5</ram:PerPackageUnitQuantity>
+        <ram:ShipToTradeParty>
+          <ram:ID>ID-BT-186-00</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-186</ram:GlobalID>
+          <ram:Name>Name BT-X-50</ram:Name>
+          <ram:RoleCode>ST</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-51</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-52</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-54</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-54-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-59</ram:LineOne>
+            <ram:LineTwo>Text BT-X-60</ram:LineTwo>
+            <ram:LineThree>Text BT-X-61</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-64</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:ShipToTradeParty>
+        <ram:UltimateShipToTradeParty>
+          <ram:ID>ID-BT-X-67</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-68</ram:GlobalID>
+          <ram:Name>Name BT-X-69</ram:Name>
+          <ram:RoleCode>UC</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-70</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-71</ram:TradingBusinessName>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-72</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-72-1</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-77</ram:LineOne>
+            <ram:LineTwo>Text BT-X-78</ram:LineTwo>
+            <ram:LineThree>Text BT-X-79</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-82</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:UltimateShipToTradeParty>
+        <ram:ActualDeliverySupplyChainEvent>
+          <ram:OccurrenceDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:OccurrenceDateTime>
+        </ram:ActualDeliverySupplyChainEvent>
+        <ram:DespatchAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-86</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DespatchAdviceReferencedDocument>
+        <ram:ReceivingAdviceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-89</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:ReceivingAdviceReferencedDocument>
+        <ram:DeliveryNoteReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-92</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:DeliveryNoteReferencedDocument>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:CalculatedAmount>17.10</ram:CalculatedAmount>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:DueDateTypeCode>5</ram:DueDateTypeCode>
+          <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:BillingSpecifiedPeriod>
+          <ram:StartDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:StartDateTime>
+          <ram:EndDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:EndDateTime>
+        </ram:BillingSpecifiedPeriod>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>false</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>10.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>9.00</ram:ActualAmount>
+          <ram:ReasonCode>95</ram:ReasonCode>
+          <ram:Reason>Text BT-139</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode>FC</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:CalculationPercent>5.00</ram:CalculationPercent>
+          <ram:BasisAmount>90.00</ram:BasisAmount>
+          <ram:ActualAmount>4.50</ram:ActualAmount>
+          <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+          <ram:Reason>Text BT-144</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>90.00</ram:LineTotalAmount>
+          <ram:ChargeTotalAmount>9.00</ram:ChargeTotalAmount>
+          <ram:AllowanceTotalAmount>9.00</ram:AllowanceTotalAmount>
+          <ram:TaxTotalAmount currencyID="EUR">17.10</ram:TaxTotalAmount>
+          <ram:TaxTotalAmount currencyID="USD">18.81</ram:TaxTotalAmount>
+          <ram:GrandTotalAmount>107.10</ram:GrandTotalAmount>
+          <ram:TotalAllowanceChargeAmount>0.00</ram:TotalAllowanceChargeAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+        <ram:InvoiceReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-331</ram:IssuerAssignedID>
+          <ram:LineID>1</ram:LineID>
+          <ram:TypeCode>380</ram:TypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:InvoiceReferencedDocument>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-128</ram:IssuerAssignedID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+        </ram:AdditionalReferencedDocument>
+        <ram:ReceivableSpecifiedTradeAccountingAccount>
+          <ram:ID>Text BT-133</ram:ID>
+          <ram:TypeCode>1</ram:TypeCode>
+        </ram:ReceivableSpecifiedTradeAccountingAccount>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:ApplicableHeaderTradeAgreement>
+      <ram:BuyerReference>Text BT-10</ram:BuyerReference>
+      <ram:SellerTradeParty>
+        <ram:ID>ID-BT-29</ram:ID>
+        <ram:GlobalID schemeID="0088">VAL-BT-29-0</ram:GlobalID>
+        <ram:Name>Name BT-27</ram:Name>
+        <ram:RoleCode>SE</ram:RoleCode>
+        <ram:Description>Text BT-33</ram:Description>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-30</ram:ID>
+          <ram:TradingBusinessName>Text BT-28</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-101</ram:LineOne>
+            <ram:LineTwo>Text BT-X-102</ram:LineTwo>
+            <ram:LineThree>Text BT-X-103</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-106</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-41</ram:PersonName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-35</ram:LineOne>
+          <ram:LineTwo>Text BT-36</ram:LineTwo>
+          <ram:LineThree>Text BT-162</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-39</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="FC">201/113/40209</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:SellerTradeParty>
+      <ram:BuyerTradeParty>
+        <ram:ID>ID-BT-46</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-46-0</ram:GlobalID>
+        <ram:Name>Name BT-44</ram:Name>
+        <ram:RoleCode>BY</ram:RoleCode>
+        <ram:Description>Text BT-X-334</ram:Description>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-47</ram:ID>
+          <ram:TradingBusinessName>Text BT-45</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-109</ram:LineOne>
+            <ram:LineTwo>Text BT-X-110</ram:LineTwo>
+            <ram:LineThree>Text BT-X-111</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-114</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-56</ram:PersonName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-50</ram:LineOne>
+          <ram:LineTwo>Text BT-51</ram:LineTwo>
+          <ram:LineThree>Text BT-163</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-54</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:BuyerTradeParty>
+      <ram:SalesAgentTradeParty>
+        <ram:ID>ID-BT-X-337</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-338</ram:GlobalID>
+        <ram:Name>Name BT-X-335</ram:Name>
+        <ram:RoleCode>AB</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-339</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-336</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-356</ram:LineOne>
+            <ram:LineTwo>Text BT-X-357</ram:LineTwo>
+            <ram:LineThree>Text BT-X-358</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-361</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-342</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-343</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-349</ram:LineOne>
+          <ram:LineTwo>Text BT-X-350</ram:LineTwo>
+          <ram:LineThree>Text BT-X-351</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-354</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:SalesAgentTradeParty>
+      <ram:BuyerTaxRepresentativeTradeParty>
+        <ram:ID>ID-BT-X-364</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-365</ram:GlobalID>
+        <ram:Name>Name BT-X-362</ram:Name>
+        <ram:RoleCode>AE</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-366</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-363</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-383</ram:LineOne>
+            <ram:LineTwo>Text BT-X-384</ram:LineTwo>
+            <ram:LineThree>Text BT-X-385</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-388</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-369</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-370</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-376</ram:LineOne>
+          <ram:LineTwo>Text BT-X-377</ram:LineTwo>
+          <ram:LineThree>Text BT-X-378</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-381</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:BuyerTaxRepresentativeTradeParty>
+      <ram:SellerTaxRepresentativeTradeParty>
+        <ram:ID>ID-BT-X-116</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-117</ram:GlobalID>
+        <ram:Name>Name BT-62</ram:Name>
+        <ram:RoleCode>TR</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-118</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-119</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-390</ram:LineOne>
+            <ram:LineTwo>Text BT-X-391</ram:LineTwo>
+            <ram:LineThree>Text BT-X-392</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-395</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-120</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-121</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-64</ram:LineOne>
+          <ram:LineTwo>Text BT-65</ram:LineTwo>
+          <ram:LineThree>Text BT-164</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-68</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:SellerTaxRepresentativeTradeParty>
+      <ram:ProductEndUserTradeParty>
+        <ram:ID>ID-BT-X-126</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-127</ram:GlobalID>
+        <ram:Name>Name BT-X-128</ram:Name>
+        <ram:RoleCode>EN</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-129</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-130</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-397</ram:LineOne>
+            <ram:LineTwo>Text BT-X-398</ram:LineTwo>
+            <ram:LineThree>Text BT-X-399</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-402</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-131</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-132</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-137</ram:LineOne>
+          <ram:LineTwo>Text BT-X-138</ram:LineTwo>
+          <ram:LineThree>Text BT-X-139</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-142</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:ProductEndUserTradeParty>
+      <ram:ApplicableTradeDeliveryTerms>
+        <ram:DeliveryTypeCode>EXW</ram:DeliveryTypeCode>
+        <ram:RelevantTradeLocation>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:Name>Name BT-X-564</ram:Name>
+        </ram:RelevantTradeLocation>
+      </ram:ApplicableTradeDeliveryTerms>
+      <ram:SellerOrderReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-14</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:SellerOrderReferencedDocument>
+      <ram:BuyerOrderReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-13</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:BuyerOrderReferencedDocument>
+      <ram:QuotationReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-X-403</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:QuotationReferencedDocument>
+      <ram:ContractReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-12</ram:IssuerAssignedID>
+        <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:ContractReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-122</ram:IssuerAssignedID>
+        <ram:URIID>info@example.com</ram:URIID>
+        <ram:TypeCode>916</ram:TypeCode>
+        <ram:Name>Name BT-123</ram:Name>
+        <ram:AttachmentBinaryObject mimeCode="application/pdf" filename="anhang.pdf">JVBERi0xLjQKJcOkw7zDtsOfCjEgMCBvYmoKPDwvVHlwZS9DYXRhbG9nPj4KZW5kb2JqCnRyYWlsZXIKPDwvUm9vdCAxIDAgUj4+CiUlRU9G</ram:AttachmentBinaryObject>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:AdditionalReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-17</ram:IssuerAssignedID>
+        <ram:TypeCode>50</ram:TypeCode>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:AdditionalReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-18</ram:IssuerAssignedID>
+        <ram:TypeCode>130</ram:TypeCode>
+        <ram:ReferenceTypeCode>AAA</ram:ReferenceTypeCode>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:AdditionalReferencedDocument>
+      <ram:BuyerAgentTradeParty>
+        <ram:ID>ID-BT-X-408</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-409</ram:GlobalID>
+        <ram:Name>Name BT-X-406</ram:Name>
+        <ram:RoleCode>AF</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-410</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-407</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-427</ram:LineOne>
+            <ram:LineTwo>Text BT-X-428</ram:LineTwo>
+            <ram:LineThree>Text BT-X-429</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-432</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-413</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-414</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-420</ram:LineOne>
+          <ram:LineTwo>Text BT-X-421</ram:LineTwo>
+          <ram:LineThree>Text BT-X-422</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-425</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:BuyerAgentTradeParty>
+      <ram:SpecifiedProcuringProject>
+        <ram:ID>ID-BT-11</ram:ID>
+        <ram:Name>Name BT-11-0</ram:Name>
+      </ram:SpecifiedProcuringProject>
+      <ram:UltimateCustomerOrderReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-X-150</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:UltimateCustomerOrderReferencedDocument>
+    </ram:ApplicableHeaderTradeAgreement>
+    <ram:ApplicableHeaderTradeDelivery>
+      <ram:RelatedSupplyChainConsignment>
+        <ram:SpecifiedLogisticsTransportMovement>
+          <ram:ModeCode>3</ram:ModeCode>
+        </ram:SpecifiedLogisticsTransportMovement>
+      </ram:RelatedSupplyChainConsignment>
+      <ram:ShipToTradeParty>
+        <ram:ID>ID-BT-71</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-71-0</ram:GlobalID>
+        <ram:Name>Name BT-70</ram:Name>
+        <ram:RoleCode>ST</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-153</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-154</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-434</ram:LineOne>
+            <ram:LineTwo>Text BT-X-435</ram:LineTwo>
+            <ram:LineThree>Text BT-X-436</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-439</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-155</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-156</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-75</ram:LineOne>
+          <ram:LineTwo>Text BT-76</ram:LineTwo>
+          <ram:LineThree>Text BT-165</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-79</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:ShipToTradeParty>
+      <ram:UltimateShipToTradeParty>
+        <ram:ID>ID-BT-X-162</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-163</ram:GlobalID>
+        <ram:Name>Name BT-X-164</ram:Name>
+        <ram:RoleCode>UC</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-165</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-166</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-441</ram:LineOne>
+            <ram:LineTwo>Text BT-X-442</ram:LineTwo>
+            <ram:LineThree>Text BT-X-443</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-446</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-167</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-168</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-173</ram:LineOne>
+          <ram:LineTwo>Text BT-X-174</ram:LineTwo>
+          <ram:LineThree>Text BT-X-175</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-178</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:UltimateShipToTradeParty>
+      <ram:ShipFromTradeParty>
+        <ram:ID>ID-BT-X-181</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-182</ram:GlobalID>
+        <ram:Name>Name BT-X-183</ram:Name>
+        <ram:RoleCode>SF</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-184</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-185</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-448</ram:LineOne>
+            <ram:LineTwo>Text BT-X-449</ram:LineTwo>
+            <ram:LineThree>Text BT-X-450</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-453</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-186</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-187</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-192</ram:LineOne>
+          <ram:LineTwo>Text BT-X-193</ram:LineTwo>
+          <ram:LineThree>Text BT-X-194</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-197</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:ShipFromTradeParty>
+      <ram:ActualDeliverySupplyChainEvent>
+        <ram:OccurrenceDateTime>
+          <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+        </ram:OccurrenceDateTime>
+      </ram:ActualDeliverySupplyChainEvent>
+      <ram:DespatchAdviceReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-16</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:DespatchAdviceReferencedDocument>
+      <ram:ReceivingAdviceReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-15</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:ReceivingAdviceReferencedDocument>
+      <ram:DeliveryNoteReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-X-202</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:DeliveryNoteReferencedDocument>
+    </ram:ApplicableHeaderTradeDelivery>
+    <ram:ApplicableHeaderTradeSettlement>
+      <ram:CreditorReferenceID>ID-BT-90</ram:CreditorReferenceID>
+      <ram:PaymentReference>Text BT-83</ram:PaymentReference>
+      <ram:TaxCurrencyCode>USD</ram:TaxCurrencyCode>
+      <ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode>
+      <ram:InvoiceIssuerReference>Text BT-X-204</ram:InvoiceIssuerReference>
+      <ram:InvoicerTradeParty>
+        <ram:ID>ID-BT-X-205</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-206</ram:GlobalID>
+        <ram:Name>Name BT-X-207</ram:Name>
+        <ram:RoleCode>II</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-208</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-209</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-455</ram:LineOne>
+            <ram:LineTwo>Text BT-X-456</ram:LineTwo>
+            <ram:LineThree>Text BT-X-457</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-460</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-210</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-211</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-216</ram:LineOne>
+          <ram:LineTwo>Text BT-X-217</ram:LineTwo>
+          <ram:LineThree>Text BT-X-218</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-221</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:InvoicerTradeParty>
+      <ram:InvoiceeTradeParty>
+        <ram:ID>ID-BT-X-224</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-225</ram:GlobalID>
+        <ram:Name>Name BT-X-226</ram:Name>
+        <ram:RoleCode>IV</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-227</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-228</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-462</ram:LineOne>
+            <ram:LineTwo>Text BT-X-463</ram:LineTwo>
+            <ram:LineThree>Text BT-X-464</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-467</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-229</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-230</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-235</ram:LineOne>
+          <ram:LineTwo>Text BT-X-236</ram:LineTwo>
+          <ram:LineThree>Text BT-X-237</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-240</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:InvoiceeTradeParty>
+      <ram:PayeeTradeParty>
+        <ram:ID>ID-BT-60</ram:ID>
+        <ram:GlobalID schemeID="0088">VAL-BT-60-0</ram:GlobalID>
+        <ram:Name>Name BT-59</ram:Name>
+        <ram:RoleCode>PE</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-61</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-243</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-470</ram:LineOne>
+            <ram:LineTwo>Text BT-X-471</ram:LineTwo>
+            <ram:LineThree>Text BT-X-472</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-475</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-244</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-245</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-250</ram:LineOne>
+          <ram:LineTwo>Text BT-X-251</ram:LineTwo>
+          <ram:LineThree>Text BT-X-252</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-255</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:PayeeTradeParty>
+      <ram:PayerTradeParty>
+        <ram:ID>ID-BT-X-478</ram:ID>
+        <ram:GlobalID schemeID="0088">ID-BT-X-479</ram:GlobalID>
+        <ram:Name>Name BT-X-476</ram:Name>
+        <ram:RoleCode>PR</ram:RoleCode>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID schemeID="0088">ID-BT-X-480</ram:ID>
+          <ram:TradingBusinessName>Text BT-X-477</ram:TradingBusinessName>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-498</ram:LineOne>
+            <ram:LineTwo>Text BT-X-499</ram:LineTwo>
+            <ram:LineThree>Text BT-X-500</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-503</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Text BT-X-484</ram:PersonName>
+          <ram:DepartmentName>Text BT-X-485</ram:DepartmentName>
+          <ram:TypeCode>SR</ram:TypeCode>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:FaxUniversalCommunication>
+            <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+          </ram:FaxUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>info@example.com</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10115</ram:PostcodeCode>
+          <ram:LineOne>Text BT-X-491</ram:LineOne>
+          <ram:LineTwo>Text BT-X-492</ram:LineTwo>
+          <ram:LineThree>Text BT-X-493</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Text BT-X-496</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:PayerTradeParty>
+      <ram:TaxApplicableTradeCurrencyExchange>
+        <ram:SourceCurrencyCode>EUR</ram:SourceCurrencyCode>
+        <ram:TargetCurrencyCode>USD</ram:TargetCurrencyCode>
+        <ram:ConversionRate>1.10</ram:ConversionRate>
+        <ram:ConversionRateDateTime>
+          <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+        </ram:ConversionRateDateTime>
+      </ram:TaxApplicableTradeCurrencyExchange>
+      <ram:SpecifiedTradeSettlementPaymentMeans>
+        <ram:TypeCode>58</ram:TypeCode>
+        <ram:Information>Text BT-82</ram:Information>
+        <ram:ApplicableTradeSettlementFinancialCard>
+          <ram:ID>Text BT-87</ram:ID>
+          <ram:CardholderName>Text BT-88</ram:CardholderName>
+        </ram:ApplicableTradeSettlementFinancialCard>
+        <ram:PayerPartyDebtorFinancialAccount>
+          <ram:IBANID>DE02120300000000202051</ram:IBANID>
+          <ram:AccountName>Text BT-216</ram:AccountName>
+        </ram:PayerPartyDebtorFinancialAccount>
+        <ram:PayeePartyCreditorFinancialAccount>
+          <ram:IBANID>DE02120300000000202051</ram:IBANID>
+          <ram:AccountName>Text BT-85</ram:AccountName>
+          <ram:ProprietaryID>ID-BT-84-0</ram:ProprietaryID>
+        </ram:PayeePartyCreditorFinancialAccount>
+        <ram:PayerSpecifiedDebtorFinancialInstitution>
+          <ram:BICID>BYLADEM1001</ram:BICID>
+        </ram:PayerSpecifiedDebtorFinancialInstitution>
+        <ram:PayeeSpecifiedCreditorFinancialInstitution>
+          <ram:BICID>BYLADEM1001</ram:BICID>
+        </ram:PayeeSpecifiedCreditorFinancialInstitution>
+      </ram:SpecifiedTradeSettlementPaymentMeans>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>19.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:BasisAmount>100.00</ram:BasisAmount>
+        <ram:LineTotalBasisAmount>90.00</ram:LineTotalBasisAmount>
+        <ram:AllowanceChargeBasisAmount>10.00</ram:AllowanceChargeBasisAmount>
+        <ram:CategoryCode>S</ram:CategoryCode>
+        <ram:DueDateTypeCode>5</ram:DueDateTypeCode>
+        <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+        <ram:BasisAmount>95.00</ram:BasisAmount>
+        <ram:LineTotalBasisAmount>90.00</ram:LineTotalBasisAmount>
+        <ram:AllowanceChargeBasisAmount>5.00</ram:AllowanceChargeBasisAmount>
+        <ram:CategoryCode>E</ram:CategoryCode>
+        <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+        <ram:TaxPointDate>
+          <udt:DateString format="102">20261107</udt:DateString>
+        </ram:TaxPointDate>
+        <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:BillingSpecifiedPeriod>
+        <ram:Description>Text BT-X-264</ram:Description>
+        <ram:StartDateTime>
+          <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+        </ram:StartDateTime>
+        <ram:EndDateTime>
+          <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+        </ram:EndDateTime>
+      </ram:BillingSpecifiedPeriod>
+      <ram:SpecifiedTradeAllowanceCharge>
+        <ram:ChargeIndicator>
+          <udt:Indicator>false</udt:Indicator>
+        </ram:ChargeIndicator>
+        <ram:SequenceNumeric>1</ram:SequenceNumeric>
+        <ram:CalculationPercent>10.00</ram:CalculationPercent>
+        <ram:BasisAmount>100.00</ram:BasisAmount>
+        <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+        <ram:ActualAmount>10.00</ram:ActualAmount>
+        <ram:ReasonCode>95</ram:ReasonCode>
+        <ram:Reason>Text BT-97</ram:Reason>
+        <ram:CategoryTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+          <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+        </ram:CategoryTradeTax>
+      </ram:SpecifiedTradeAllowanceCharge>
+      <ram:SpecifiedTradeAllowanceCharge>
+        <ram:ChargeIndicator>
+          <udt:Indicator>true</udt:Indicator>
+        </ram:ChargeIndicator>
+        <ram:SequenceNumeric>2</ram:SequenceNumeric>
+        <ram:CalculationPercent>10.00</ram:CalculationPercent>
+        <ram:BasisAmount>100.00</ram:BasisAmount>
+        <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+        <ram:ActualAmount>10.00</ram:ActualAmount>
+        <ram:ReasonCode>FC</ram:ReasonCode>
+        <ram:Reason>Text BT-104</ram:Reason>
+        <ram:CategoryTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:RateApplicablePercent>19.00</ram:RateApplicablePercent>
+        </ram:CategoryTradeTax>
+      </ram:SpecifiedTradeAllowanceCharge>
+      <ram:SpecifiedTradeAllowanceCharge>
+        <ram:ChargeIndicator>
+          <udt:Indicator>true</udt:Indicator>
+        </ram:ChargeIndicator>
+        <ram:SequenceNumeric>3</ram:SequenceNumeric>
+        <ram:CalculationPercent>10.00</ram:CalculationPercent>
+        <ram:BasisAmount>100.00</ram:BasisAmount>
+        <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+        <ram:ActualAmount>10.00</ram:ActualAmount>
+        <ram:ReasonCode listID="5153">AAA</ram:ReasonCode>
+        <ram:Reason>Text BT-104</ram:Reason>
+        <ram:CategoryTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+          <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+        </ram:CategoryTradeTax>
+      </ram:SpecifiedTradeAllowanceCharge>
+      <ram:SpecifiedLogisticsServiceCharge>
+        <ram:Description>Text BT-X-271</ram:Description>
+        <ram:AppliedAmount>5.00</ram:AppliedAmount>
+        <ram:AppliedTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+          <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+        </ram:AppliedTradeTax>
+      </ram:SpecifiedLogisticsServiceCharge>
+      <ram:SpecifiedTradePaymentTerms>
+        <ram:Description>Text BT-20</ram:Description>
+        <ram:DueDateDateTime>
+          <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+        </ram:DueDateDateTime>
+        <ram:DirectDebitMandateID>ID-BT-89</ram:DirectDebitMandateID>
+        <ram:PartialPaymentAmount>100.00</ram:PartialPaymentAmount>
+        <ram:ApplicableTradePaymentPenaltyTerms>
+          <ram:BasisDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:BasisDateTime>
+          <ram:BasisPeriodMeasure unitCode="DAY">30</ram:BasisPeriodMeasure>
+          <ram:BasisAmount>100.00</ram:BasisAmount>
+          <ram:CalculationPercent>2.00</ram:CalculationPercent>
+          <ram:ActualPenaltyAmount>2.00</ram:ActualPenaltyAmount>
+        </ram:ApplicableTradePaymentPenaltyTerms>
+        <ram:ApplicableTradePaymentDiscountTerms>
+          <ram:BasisDateTime>
+            <udt:DateTimeString format="102">20261107</udt:DateTimeString>
+          </ram:BasisDateTime>
+          <ram:BasisPeriodMeasure unitCode="DAY">14</ram:BasisPeriodMeasure>
+          <ram:BasisAmount>100.00</ram:BasisAmount>
+          <ram:CalculationPercent>3.00</ram:CalculationPercent>
+          <ram:ActualDiscountAmount>3.00</ram:ActualDiscountAmount>
+        </ram:ApplicableTradePaymentDiscountTerms>
+        <ram:PayeeTradeParty>
+          <ram:ID>ID-BT-X-506</ram:ID>
+          <ram:GlobalID schemeID="0088">ID-BT-X-507</ram:GlobalID>
+          <ram:Name>Name BT-X-504</ram:Name>
+          <ram:RoleCode>PE</ram:RoleCode>
+          <ram:SpecifiedLegalOrganization>
+            <ram:ID schemeID="0088">ID-BT-X-508</ram:ID>
+            <ram:TradingBusinessName>Text BT-X-505</ram:TradingBusinessName>
+            <ram:PostalTradeAddress>
+              <ram:PostcodeCode>10115</ram:PostcodeCode>
+              <ram:LineOne>Text BT-X-526</ram:LineOne>
+              <ram:LineTwo>Text BT-X-527</ram:LineTwo>
+              <ram:LineThree>Text BT-X-528</ram:LineThree>
+              <ram:CityName>Berlin</ram:CityName>
+              <ram:CountryID>DE</ram:CountryID>
+              <ram:CountrySubDivisionName>Text BT-X-531</ram:CountrySubDivisionName>
+            </ram:PostalTradeAddress>
+          </ram:SpecifiedLegalOrganization>
+          <ram:DefinedTradeContact>
+            <ram:PersonName>Text BT-X-512</ram:PersonName>
+            <ram:DepartmentName>Text BT-X-513</ram:DepartmentName>
+            <ram:TypeCode>SR</ram:TypeCode>
+            <ram:TelephoneUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:TelephoneUniversalCommunication>
+            <ram:FaxUniversalCommunication>
+              <ram:CompleteNumber>+49 30 123456</ram:CompleteNumber>
+            </ram:FaxUniversalCommunication>
+            <ram:EmailURIUniversalCommunication>
+              <ram:URIID>info@example.com</ram:URIID>
+            </ram:EmailURIUniversalCommunication>
+          </ram:DefinedTradeContact>
+          <ram:PostalTradeAddress>
+            <ram:PostcodeCode>10115</ram:PostcodeCode>
+            <ram:LineOne>Text BT-X-519</ram:LineOne>
+            <ram:LineTwo>Text BT-X-520</ram:LineTwo>
+            <ram:LineThree>Text BT-X-521</ram:LineThree>
+            <ram:CityName>Berlin</ram:CityName>
+            <ram:CountryID>DE</ram:CountryID>
+            <ram:CountrySubDivisionName>Text BT-X-524</ram:CountrySubDivisionName>
+          </ram:PostalTradeAddress>
+          <ram:URIUniversalCommunication>
+            <ram:URIID schemeID="EM">info@example.com</ram:URIID>
+          </ram:URIUniversalCommunication>
+          <ram:SpecifiedTaxRegistration>
+            <ram:ID schemeID="VA">DE123456789</ram:ID>
+          </ram:SpecifiedTaxRegistration>
+        </ram:PayeeTradeParty>
+      </ram:SpecifiedTradePaymentTerms>
+      <ram:SpecifiedTradeSettlementHeaderMonetarySummation>
+        <ram:LineTotalAmount>180.00</ram:LineTotalAmount>
+        <ram:ChargeTotalAmount>25.00</ram:ChargeTotalAmount>
+        <ram:AllowanceTotalAmount>10.00</ram:AllowanceTotalAmount>
+        <ram:TaxBasisTotalAmount>195.00</ram:TaxBasisTotalAmount>
+        <ram:TaxTotalAmount currencyID="EUR">19.00</ram:TaxTotalAmount>
+        <ram:TaxTotalAmount currencyID="USD">20.90</ram:TaxTotalAmount>
+        <ram:RoundingAmount>0.00</ram:RoundingAmount>
+        <ram:GrandTotalAmount>214.00</ram:GrandTotalAmount>
+        <ram:TotalPrepaidAmount>19.00</ram:TotalPrepaidAmount>
+        <ram:DuePayableAmount>200.00</ram:DuePayableAmount>
+      </ram:SpecifiedTradeSettlementHeaderMonetarySummation>
+      <ram:SpecifiedFinancialAdjustment>
+        <ram:Reason>Text BT-180</ram:Reason>
+        <ram:ActualAmount>5.00</ram:ActualAmount>
+      </ram:SpecifiedFinancialAdjustment>
+      <ram:InvoiceReferencedDocument>
+        <ram:IssuerAssignedID>ID-BT-25</ram:IssuerAssignedID>
+        <ram:TypeCode>380</ram:TypeCode>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:InvoiceReferencedDocument>
+      <ram:ReceivableSpecifiedTradeAccountingAccount>
+        <ram:ID>Text BT-19</ram:ID>
+        <ram:TypeCode>1</ram:TypeCode>
+      </ram:ReceivableSpecifiedTradeAccountingAccount>
+      <ram:SpecifiedAdvancePayment>
+        <ram:PaidAmount>19.00</ram:PaidAmount>
+        <ram:FormattedReceivedDateTime>
+          <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+        </ram:FormattedReceivedDateTime>
+        <ram:IncludedTradeTax>
+          <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:ExemptionReason>Steuerfreie Leistung</ram:ExemptionReason>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:ExemptionReasonCode>VATEX-EU-132</ram:ExemptionReasonCode>
+          <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+        </ram:IncludedTradeTax>
+        <ram:InvoiceSpecifiedReferencedDocument>
+          <ram:IssuerAssignedID>ID-BT-X-558</ram:IssuerAssignedID>
+          <ram:TypeCode>386</ram:TypeCode>
+          <ram:FormattedIssueDateTime>
+            <qdt:DateTimeString format="102">20261107</qdt:DateTimeString>
+          </ram:FormattedIssueDateTime>
+        </ram:InvoiceSpecifiedReferencedDocument>
+      </ram:SpecifiedAdvancePayment>
+    </ram:ApplicableHeaderTradeSettlement>
+  </rsm:SupplyChainTradeTransaction>
+</rsm:CrossIndustryInvoice>
